@@ -57,7 +57,7 @@ native drivers in companion repos may have their own license posture
 (v4l2loopback is GPL-2; CMIO extensions are Apple-blessed; DirectShow
 filters are Microsoft-blessed and ship under our MIT).
 
-[plane]: https://github.com/wave-av/wave-foundation/blob/master/frameworks/protocol-plane/README.md
+[plane]: https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md
 
 ---
 
